@@ -1,0 +1,13 @@
+case,description,data_source,modified_record,expected,break_reason,break_rel_s,restart_rel_s,confirm_rel_s,confirm_count,actual,note
+T3_NORMAL,现场目标 40.2-44.4s 记录，正常停稳,field_baseline_copy,无修改,确认 1 次，约 42.209s,,,,42.20926251,1,确认 1 次，confirm_rel=42.209263s,
+T3_POSITION_OVER,位置超差：只改 41.0s 附近一条记录的 map_x +0.5m,field_baseline_copy,rel=41.001911s 的 map_x 由原值加 0.5m,该条 POSITION_ERR 清零；下一条重新计时，约 43.0s 确认,POSITION_ERR,41.001418317,41.012414554,43.017194384,1,确认 1 次，confirm_rel=43.017194s,
+T3_SPEED_INTERRUPT,速度中断：只改 41.0s 附近一条记录的 vx=0.2m/s,field_baseline_copy,rel=41.001911s 的 vx 改为 0.2,该条 SPEED_OVER 清零；下一条重新计时，约 43.0s 确认,SPEED_OVER,41.001418317,41.012414554,43.017194384,1,确认 1 次，confirm_rel=43.017194s,
+T3_SAMPLING_GAP,采样断档：删除 41.0-41.2s 的记录,field_baseline_copy,"删除 [41.0, 41.2)s 的 odom/loc 记录",41.2s 处 GAP_RESTART；重新积满 2 秒，约 43.2s 确认,GAP_RESTART,41.201390816,41.201390816,43.206270612,1,确认 1 次，confirm_rel=43.206271s,
+T3_TWO_LOW_SPEED,只有两条相隔很久的低速记录,field_baseline_copy,只保留 40.2038s 和 42.4s 两条记录,不确认；42.4s 处 GAP_RESTART,GAP_RESTART,42.398298893,42.398298893,,0,未确认,
+T3_TWO_LOW_SPEED_CONTINUE,两条相隔很久的低速记录后继续喂数据,field_baseline_copy,两条记录后接 42.41s 起的正常记录,不确认直到 42.4s 重新积满，约 44.4s 确认,GAP_RESTART,42.398298893,42.398298893,44.403039673,1,确认 1 次，confirm_rel=44.403040s,
+T3_DUPLICATE_TIME,重复时间：重复 41.0s 附近的一条记录,field_baseline_copy,重复 rel=41.001911s 的记录,重复时间 TIME_OUT_OF_ORDER；下一条重新计时，约 43.0s 确认,TIME_OUT_OF_ORDER,41.001418317,41.012414554,43.017194384,1,确认 1 次，confirm_rel=43.017194s,
+T3_REVERSE_TIME,倒序时间：把 41.0s 附近一条记录的 stamp 提前 0.05s,field_baseline_copy,rel=41.001911s 的 stamp 提前 0.05s,倒序时间 TIME_OUT_OF_ORDER；下一条重新计时，约 43.0s 确认,TIME_OUT_OF_ORDER,40.951418317,41.001418317,43.007208831,1,确认 1 次，confirm_rel=43.007209s,
+T3_OLD_TARGET_SUCCESS,旧目标成功：在当前目标前插入旧运行 status=3,field_baseline_copy,插入 run_id=W5R-OLD、goal_id=week5_stop_01 的 status=3,旧运行 OLD_RUN 被忽略；当前目标仍按正常段确认,,,,42.20926251,1,确认 1 次，confirm_rel=42.209263s,
+T3_OLD_TARGET_ONLY,只有旧目标成功，没有当前目标 status=3,field_baseline_copy,只保留旧运行 status=3，去掉当前目标的 status=3,每个 odom 都 NO_SUCCESS；不确认,NO_SUCCESS,40.203574502,,,0,未确认,
+T3_AFTER_CONFIRM,确认后继续来消息：母本延长到 46.0s,field_baseline_copy,40.2-46.0s 全部记录,确认 1 次；42.209s 后所有消息 ALREADY_CONFIRMED,,,,42.20926251,1,确认 1 次，confirm_rel=42.209263s,
+T3_SUSTAINED_CREEP,持续低速缓行：v=0.05m/s 持续 3 秒（合成对照）,synthetic,合成 31 条 v=0.05m/s、w=0.005rad/s 的记录,全程 SPEED_OVER；不确认,SPEED_OVER,40.3,,,0,未确认,

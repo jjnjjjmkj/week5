@@ -1,0 +1,20 @@
+{
+  "goal_id": "week5_stop_01",
+  "point_name": "p3_stop",
+  "map_id": "p3_map",
+  "frame_id": "map",
+  "position": {
+    "x": -5.322054696,
+    "y": 12.450762265,
+    "z": 0.0
+  },
+  "yaw_deg": 89.353505,
+  "orientation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.7031062412891743,
+    "w": 0.7110848145335473
+  },
+  "source": "Week5任务要求.md",
+  "note": "p3_map 的 bounds/device 未在任务中给出；goal_id 是本次派发目标号，不是点位名。"
+}

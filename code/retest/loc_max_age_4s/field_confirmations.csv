@@ -1,0 +1,2 @@
+run_id,goal_id,map_id,confirm_ns,confirm_rel_s,action_source,pose_source,timer_start_ns,accumulated_ns,error_m,pose_age_ns,note
+W5R-FIELD-001,week5_stop_01,p3_map,1797392898876339292,42.20926251,offline_annotation,bag_tf_odom,1797392896870651284,2005688008,0.07484142262533154,18202443,现场单点；Week6 用同一时钟找严格晚于 confirm_ns 的原图

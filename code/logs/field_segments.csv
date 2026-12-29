@@ -1,0 +1,8 @@
+segment,start_rel_s,end_rel_s,count,note
+stationary_0,0.0,7.1,676,起始静止
+moving_1,7.1,37.7,2915,第一段移动
+rotate_at_target,37.7,38.9,114,目标前原地转向（v 低、w 高）
+low_speed_creep,38.9,40.2,124,低速缓行，未满 2 秒
+stop_target,40.2,59.8,1867,目标停稳段
+moving_2_restart,59.8,70.4,1010,重新起步
+stop_final,70.4,80.5,961,再次停稳

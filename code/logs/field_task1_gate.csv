@@ -1,0 +1,2 @@
+run_id,goal_id,map_id,frame_id,success_ns,success_rel_s,status,action_source,action_basis,loc_ns,loc_rel_s,loc_age_ns,loc_frame_id,amcl_x,amcl_y,target_x,target_y,error_m,loc_max_age_s,decision,reason
+W5R-FIELD-001,week5_stop_01,p3_map,map,1797392896867076782,40.2,3,offline_annotation,手动驾驶录包；目标停稳段 40.2-59.8s；当前 map 位姿误差约 0.075m；无 action 话题，独立离线标注，非车辆导航反馈,1797392893361118594,36.694041812,3505958188,map,-5.383044747647765,12.296131468259071,-5.322054696,12.450762265,0.16622415498576404,4.0,ACCEPT,LOC_OK
